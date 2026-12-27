@@ -41,7 +41,7 @@ hook in `LocalDefaultAdConfigRepository.refresh()`. UI code only reads `AdConfig
 - Interstitial: preload, cooldown, action counter, optional post-splash trigger.
 
 ## Build
-CI builds a debug APK on every push to `main` (GitHub Actions → artifact `QuickConvertCalc-debug-apk`).
+CI builds a debug APK on every push to `main` and publishes it under Releases (pre-release `build-N`).
 Locally: `./gradlew assembleDebug` (JDK 17).
 
 ## Before publishing on Google Play
