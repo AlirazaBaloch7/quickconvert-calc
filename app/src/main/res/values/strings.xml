@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">QuickConvert &amp; Calc</string>
+    <!-- Official Google AdMob TEST App ID -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="nav_converter">Converter</string>
+    <string name="nav_calculators">Calculators</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    <string name="saved_to_history">Saved to history</string>
+    <string name="copied">Copied to clipboard</string>
+    <string name="share_text">Try QuickConvert &amp; Calc, a fast offline unit converter and calculator: https://play.google.com/store/apps/details?id=%1$s</string>
+</resources>
